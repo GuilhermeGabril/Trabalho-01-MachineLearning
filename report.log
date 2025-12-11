@@ -1,0 +1,733 @@
+2025-12-03 10:11:02,402 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 10:11:38,077 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8718201285499593, best pos: [12.01975073 19.38048082]
+2025-12-03 10:11:38,077 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 10:12:24,462 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 10:13:00,869 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8689545363886999, best pos: [12.4876118 17.8028022]
+2025-12-03 10:13:00,937 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 10:39:47,273 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 10:40:21,170 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8676367310456115, best pos: [10.40137366 10.83829921]
+2025-12-03 10:40:21,225 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 10:59:28,648 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8814463717180239, best pos: [164.36066855  15.57542093]
+2025-12-03 10:59:30,593 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 11:00:25,595 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8909463229573706, best pos: [13.61395318 16.99026707]
+2025-12-03 11:00:25,595 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 11:01:21,404 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8909463229573706, best pos: [13.94030489 16.72283571]
+2025-12-03 11:01:21,509 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-03 11:22:51,459 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8971532768179218, best pos: [149.16711181  16.86843644]
+2025-12-03 11:22:51,459 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 11:18:50,668 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 11:19:30,362 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8692991310442981, best pos: [13.17667708 17.43220579]
+2025-12-06 11:19:30,434 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 11:34:57,850 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.880128402219707, best pos: [169.83569768  15.49708003]
+2025-12-06 11:34:59,779 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 11:35:53,605 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8900184653999789, best pos: [13.51162076 18.38420387]
+2025-12-06 11:35:53,722 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 11:59:59,303 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8986515377769532, best pos: [154.85227762  17.32013473]
+2025-12-06 12:00:03,384 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 12:00:41,222 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702728177819511, best pos: [13.65249344  9.2156572 ]
+2025-12-06 12:00:41,303 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 12:10:36,280 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8797268621153534, best pos: [61.41705598 17.19171094]
+2025-12-06 12:10:37,062 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 12:11:33,430 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.888234935931024, best pos: [14.20237112 18.53000086]
+2025-12-06 12:11:33,531 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 12:31:50,436 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8992936877931687, best pos: [122.64031518  16.46563532]
+2025-12-06 12:31:54,228 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 12:32:33,792 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.869298934058024, best pos: [14.33326848 19.1023938 ]
+2025-12-06 12:32:33,871 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 12:53:20,811 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8814462568093641, best pos: [180.84036261  14.39177927]
+2025-12-06 12:53:22,914 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 12:54:20,040 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8909104560128543, best pos: [13.51492901 19.3216843 ]
+2025-12-06 12:54:20,142 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 13:22:41,906 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8995432866045011, best pos: [120.34101529  17.33794679]
+2025-12-06 13:22:45,638 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 13:23:22,856 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8714755338943613, best pos: [12.34534398 10.22874998]
+2025-12-06 13:23:22,927 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 13:38:02,927 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8805289738082125, best pos: [95.99549415 16.31659657]
+2025-12-06 13:38:04,206 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 13:38:57,719 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8871289525776893, best pos: [10.71495094  6.61581773]
+2025-12-06 13:38:57,830 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 14:07:15,029 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8986872647404903, best pos: [151.67512606  18.40258852]
+2025-12-06 14:07:19,147 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 14:07:54,081 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8714183914593316, best pos: [11.05572132  9.07869729]
+2025-12-06 14:07:54,153 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 14:22:52,030 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8811020068797457, best pos: [99.24498348 17.53818756]
+2025-12-06 14:22:53,297 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 14:23:45,712 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8883772774984839, best pos: [12.22426391 19.54360143]
+2025-12-06 14:23:45,812 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 14:43:41,281 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8996501302682081, best pos: [92.78750495 17.25310119]
+2025-12-06 14:43:44,505 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 14:44:23,158 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8703871683141011, best pos: [12.46093845 12.26566756]
+2025-12-06 14:44:23,235 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 14:59:09,658 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798989296258327, best pos: [194.61875442  16.41181583]
+2025-12-06 14:59:11,952 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 15:00:06,539 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8897688411375592, best pos: [13.59102631 16.89841657]
+2025-12-06 15:00:06,643 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 15:22:43,690 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8982948407910427, best pos: [198.25325941  16.20396346]
+2025-12-06 15:22:48,194 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 15:23:24,636 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8713609699604138, best pos: [12.08840928 11.96046746]
+2025-12-06 15:23:24,692 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 15:39:50,283 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798988803792641, best pos: [125.13325581  18.19880938]
+2025-12-06 15:39:52,003 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 15:40:48,789 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8907677708557185, best pos: [11.05762389 15.41321673]
+2025-12-06 15:40:48,896 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 16:06:02,074 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8999714756941163, best pos: [175.34746844  17.60819003]
+2025-12-06 16:06:06,837 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 16:06:47,584 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8704446390595875, best pos: [12.35120942  9.52552717]
+2025-12-06 16:06:47,656 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 16:26:41,832 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8804146232760622, best pos: [146.40227563  15.71423301]
+2025-12-06 16:26:43,677 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 16:27:43,057 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8886271180951439, best pos: [13.64313081 19.39668279]
+2025-12-06 16:27:43,179 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 16:53:28,376 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.89775959170348, best pos: [123.11399954  17.08620894]
+2025-12-06 16:53:32,164 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 16:54:11,702 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8691276709081641, best pos: [11.35136356  7.49488874]
+2025-12-06 16:54:11,779 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 17:12:30,277 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8811606102963083, best pos: [125.32001769  19.37141363]
+2025-12-06 17:12:32,005 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 17:13:27,937 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8881635201805806, best pos: [11.27157898  5.70750953]
+2025-12-06 17:13:28,045 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 17:38:03,541 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8979379020198046, best pos: [131.10278297  16.80518084]
+2025-12-06 17:38:07,415 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 17:38:46,659 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8699862684151386, best pos: [11.10436533  8.7392548 ]
+2025-12-06 17:38:46,734 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 17:57:38,888 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8800710299673578, best pos: [148.72232789  19.16964998]
+2025-12-06 17:57:40,957 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 17:58:37,641 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8890910405110681, best pos: [11.91085279 17.24495561]
+2025-12-06 17:58:37,740 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 18:19:20,683 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8977242465062497, best pos: [88.42739095 16.93205644]
+2025-12-06 18:19:23,827 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 18:20:03,843 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8677516397055383, best pos: [12.67019487 11.70798596]
+2025-12-06 18:20:03,919 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 18:39:13,160 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8807586105573153, best pos: [143.41960001  15.593813  ]
+2025-12-06 18:39:14,987 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 18:40:10,908 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8912670639199598, best pos: [11.07354782 12.75830702]
+2025-12-06 18:40:11,022 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 19:02:44,971 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8984018371612723, best pos: [137.34681886  17.47059796]
+2025-12-06 19:02:49,071 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 19:03:27,575 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702726207956768, best pos: [11.57228827 11.23325108]
+2025-12-06 19:03:27,648 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 19:22:08,184 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8807015337843772, best pos: [165.26630973  16.68962588]
+2025-12-06 19:22:10,337 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 19:23:05,078 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8905180193378632, best pos: [11.60697668 19.54296072]
+2025-12-06 19:23:05,185 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 19:49:59,223 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8997930635734435, best pos: [182.45689477  16.44073813]
+2025-12-06 19:50:04,018 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 19:50:42,974 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8685530947774834, best pos: [11.24398633  6.73957381]
+2025-12-06 19:50:43,045 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 20:08:47,707 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8781803228769188, best pos: [116.5762563   15.52291233]
+2025-12-06 20:08:49,217 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 20:09:45,873 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8872358598691139, best pos: [11.63326329  6.4971267 ]
+2025-12-06 20:09:45,980 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 20:37:26,566 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.898044904752806, best pos: [124.47991217  16.69643116]
+2025-12-06 20:37:30,340 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 20:38:09,762 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8690685750259162, best pos: [12.03719392  7.38795146]
+2025-12-06 20:38:09,839 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 20:52:59,338 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8793828584185779, best pos: [92.86444429 16.54748177]
+2025-12-06 20:53:00,538 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 20:53:57,472 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8895904544679732, best pos: [13.49817155 15.31654634]
+2025-12-06 20:53:57,587 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 21:15:11,459 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8972604004435871, best pos: [134.5261884   18.33252128]
+2025-12-06 21:15:15,455 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 21:15:53,457 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8716478968842518, best pos: [12.85164462  9.72032644]
+2025-12-06 21:15:53,533 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 21:37:59,455 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8815036454772361, best pos: [174.58162899  17.77452459]
+2025-12-06 21:38:01,746 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 21:38:57,433 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8882703574815156, best pos: [13.06288822  9.82610519]
+2025-12-06 21:38:57,555 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 22:11:35,169 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8971887683589029, best pos: [187.9038012   17.58254642]
+2025-12-06 22:11:40,118 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 22:12:21,341 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.86821002676551, best pos: [13.2951135   9.78402761]
+2025-12-06 22:12:21,414 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 22:30:48,221 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8802429333226085, best pos: [98.61040709 16.71937717]
+2025-12-06 22:30:49,478 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 22:31:46,496 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8887698859683131, best pos: [11.29301586 19.05384722]
+2025-12-06 22:31:46,599 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 22:58:37,559 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8985444459651468, best pos: [76.18040918 17.33801   ]
+2025-12-06 22:58:40,511 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 22:59:21,804 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8688975909399448, best pos: [13.86276527  4.2424699 ]
+2025-12-06 22:59:21,884 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 23:19:32,819 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8813312989028684, best pos: [167.70990161  17.20938836]
+2025-12-06 23:19:35,015 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 23:20:35,209 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.88951932504226, best pos: [13.0954071  19.09830601]
+2025-12-06 23:20:35,325 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 23:45:59,972 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8989014929035051, best pos: [119.91266454  17.04528758]
+2025-12-06 23:46:04,024 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-06 23:46:48,125 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8710751592921298, best pos: [13.47453215  9.55856954]
+2025-12-06 23:46:48,202 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 00:04:56,038 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.880128714114641, best pos: [159.2468807   17.92028901]
+2025-12-07 00:04:58,401 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 00:05:59,979 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8884487187000145, best pos: [12.36697534 15.77090952]
+2025-12-07 00:06:00,092 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 00:32:52,072 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8990081011446562, best pos: [117.60989449  16.35312642]
+2025-12-07 00:32:56,142 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 00:33:38,262 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8694707389201376, best pos: [11.73336189  8.38945158]
+2025-12-07 00:33:38,347 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 00:53:07,188 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8820193719585114, best pos: [164.81752186  16.86565034]
+2025-12-07 00:53:09,531 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 00:54:12,947 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8896616220703173, best pos: [12.79163749 15.00046297]
+2025-12-07 00:54:13,069 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 01:18:49,817 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8974025638534371, best pos: [108.19577448  17.55545918]
+2025-12-07 01:18:53,846 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 01:19:37,782 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8701010785819288, best pos: [14.13099386 13.59584759]
+2025-12-07 01:19:37,862 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 01:37:06,162 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8796125936608176, best pos: [173.61280558  17.92339133]
+2025-12-07 01:37:08,733 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 01:38:14,478 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8893052368602241, best pos: [13.27702404 19.86876856]
+2025-12-07 01:38:14,615 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 02:03:10,795 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8983663138064321, best pos: [173.26171182  17.22530422]
+2025-12-07 02:03:16,145 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 02:03:59,784 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8681524739424095, best pos: [12.98383632 19.34235294]
+2025-12-07 02:03:59,872 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 02:22:26,225 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.879784529847114, best pos: [159.66567255  14.3756869 ]
+2025-12-07 02:22:28,084 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 02:23:22,682 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8885916329169344, best pos: [13.80718648  2.577846  ]
+2025-12-07 02:23:22,787 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 02:45:53,848 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8992579608296316, best pos: [117.45770731  19.34927868]
+2025-12-07 02:45:57,432 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 02:46:34,165 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8712464224419897, best pos: [11.24147262  8.30688488]
+2025-12-07 02:46:34,239 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:04:25,991 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798417543597579, best pos: [132.41453283  16.99503612]
+2025-12-07 03:04:27,600 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:05:22,704 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8882348341266756, best pos: [12.59685555 18.79222153]
+2025-12-07 03:05:22,805 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:32:42,438 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.898366059295561, best pos: [188.31442203  17.47113101]
+2025-12-07 03:32:46,845 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:33:22,634 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702717836040115, best pos: [11.81939155 10.35875926]
+2025-12-07 03:33:22,699 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:44:13,063 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.881044355563508, best pos: [53.13898137 14.42044233]
+2025-12-07 03:44:13,663 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:45:04,932 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8867724337493886, best pos: [11.67172944 19.31306015]
+2025-12-07 03:45:05,030 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:58:53,714 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8980808353250399, best pos: [62.76697442 16.30806924]
+2025-12-07 03:58:56,209 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 03:59:33,533 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8721633935482072, best pos: [13.85645973  7.73462656]
+2025-12-07 03:59:33,601 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 04:16:57,811 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8800135592218714, best pos: [179.87806363  19.78077315]
+2025-12-07 04:17:00,030 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 04:17:54,200 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8895193632188907, best pos: [13.8247654  17.21627813]
+2025-12-07 04:17:54,305 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 04:38:49,148 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8994365002057403, best pos: [180.32917405  19.89341592]
+2025-12-07 04:38:53,623 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 04:39:29,449 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8694135964851082, best pos: [11.79277827  9.16912125]
+2025-12-07 04:39:29,514 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 10:41:19,802 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 10:41:57,905 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8695854341782676, best pos: [13.510859    6.95440987]
+2025-12-07 10:41:57,983 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 10:48:09,299 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 10:48:47,047 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8695854341782676, best pos: [13.72397058  6.6038828 ]
+2025-12-07 10:48:47,112 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 11:06:43,630 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.880128402219707, best pos: [169.29255848  15.83206291]
+2025-12-07 11:06:45,557 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 11:07:39,558 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8898758375077888, best pos: [12.05806976 18.67182937]
+2025-12-07 11:07:39,650 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 11:33:32,290 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8988299180837673, best pos: [173.80163718  17.40004171]
+2025-12-07 11:33:36,541 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 11:34:13,094 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702728177819511, best pos: [13.25297042  9.87835398]
+2025-12-07 11:34:13,164 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 11:52:07,999 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.880013706961577, best pos: [178.25166858  14.75411491]
+2025-12-07 11:52:09,969 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 11:53:03,577 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.888234935931024, best pos: [14.00681361 18.22734921]
+2025-12-07 11:53:03,669 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 12:15:42,320 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8996504102301662, best pos: [118.18811328  16.38928919]
+2025-12-07 12:15:45,627 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 12:16:21,380 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.869298917642501, best pos: [11.65261043  8.91682852]
+2025-12-07 12:16:21,451 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 12:26:43,014 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8812742057144078, best pos: [69.30364018 14.58043528]
+2025-12-07 12:26:43,785 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 12:27:38,204 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8909104560128543, best pos: [13.45172718 19.92915757]
+2025-12-07 12:27:38,301 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 12:48:43,291 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8995432866045011, best pos: [120.94716443  17.98824391]
+2025-12-07 12:48:46,670 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 12:49:22,342 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8712463896109439, best pos: [12.43333324 16.14541548]
+2025-12-07 12:49:22,402 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:01:22,548 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8805289738082125, best pos: [95.45008489 16.82504558]
+2025-12-07 13:01:23,685 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:02:13,521 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8871289525776893, best pos: [10.52120883  6.74185001]
+2025-12-07 13:02:13,617 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:22:05,087 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8979024295671387, best pos: [116.15661505  18.30932542]
+2025-12-07 13:22:08,503 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:22:43,937 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8714183914593316, best pos: [11.57415085  9.20005145]
+2025-12-07 13:22:44,004 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:37:46,580 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8812740251436564, best pos: [123.30634963  15.42153097]
+2025-12-07 13:37:47,981 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:38:41,415 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8883772774984839, best pos: [12.64780053 19.45044137]
+2025-12-07 13:38:41,514 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:56:00,277 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8996501302682081, best pos: [92.72629737 17.63479232]
+2025-12-07 13:56:03,236 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 13:56:39,978 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8703872339761926, best pos: [12.75692259 16.90215509]
+2025-12-07 13:56:40,054 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 14:13:52,318 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8800707344879465, best pos: [194.07738361  15.79930176]
+2025-12-07 14:13:54,493 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 14:14:48,859 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8897688411375592, best pos: [13.74480059 16.63647413]
+2025-12-07 14:14:48,944 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 14:37:11,916 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8982948407910427, best pos: [198.42096292  16.32736645]
+2025-12-07 14:37:16,454 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 14:37:52,569 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8711317435993824, best pos: [12.64614853 13.87208056]
+2025-12-07 14:37:52,643 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 14:57:12,710 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8804719462818431, best pos: [179.15945012  18.44142991]
+2025-12-07 14:57:14,884 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 14:58:05,376 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8905893905489043, best pos: [11.99478064 13.8634862 ]
+2025-12-07 14:58:05,464 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 15:25:57,122 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.9000785229665202, best pos: [172.84911039  17.14553487]
+2025-12-07 15:26:01,412 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 15:26:37,896 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8704446390595875, best pos: [12.58978904  9.09459864]
+2025-12-07 15:26:37,980 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 15:45:11,026 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8808156216681619, best pos: [189.32433714  15.32577809]
+2025-12-07 15:45:13,196 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 15:46:06,496 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8886271180951439, best pos: [13.00005375 19.74801347]
+2025-12-07 15:46:06,589 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 16:08:28,474 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8980450065571544, best pos: [109.51153339  17.24043434]
+2025-12-07 16:08:31,641 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 16:09:06,582 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8691276709081641, best pos: [11.19495342  7.86671798]
+2025-12-07 16:09:06,642 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 16:24:58,433 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8811606102963083, best pos: [125.10168657  19.80358088]
+2025-12-07 16:24:59,986 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 16:25:50,881 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8884489159459397, best pos: [11.6531877  14.71673198]
+2025-12-07 16:25:50,978 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 16:47:48,977 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8977595344385341, best pos: [126.19006218  16.5954119 ]
+2025-12-07 16:47:52,402 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 16:48:27,277 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8699862684151386, best pos: [11.21032524  8.47555052]
+2025-12-07 16:48:27,336 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 17:06:53,574 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8803003548215262, best pos: [177.74684813  18.58924239]
+2025-12-07 17:06:55,763 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 17:07:47,166 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8890910405110681, best pos: [11.59440358 17.88538418]
+2025-12-07 17:07:47,255 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 17:33:00,389 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8977954968246269, best pos: [151.52549851  16.88755432]
+2025-12-07 17:33:04,214 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 17:33:40,633 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8677516397055383, best pos: [12.78279441 11.77642592]
+2025-12-07 17:33:40,696 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 17:48:59,909 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.880643948130231, best pos: [157.36748551  17.19599948]
+2025-12-07 17:49:01,803 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 17:49:53,822 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8912670639199598, best pos: [11.78585379 12.68389852]
+2025-12-07 17:49:53,911 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 18:11:03,507 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8986872329266313, best pos: [152.01144885  17.81845295]
+2025-12-07 18:11:07,418 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 18:11:43,037 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702726207956768, best pos: [11.76627049 11.02391342]
+2025-12-07 18:11:43,101 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 18:28:06,671 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8808159663941417, best pos: [191.67973754  15.74053177]
+2025-12-07 18:28:08,835 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 18:28:59,922 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8900542687167772, best pos: [11.61514657 18.92140125]
+2025-12-07 18:29:00,029 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 18:48:59,861 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8997930635734435, best pos: [182.73958893  16.23560406]
+2025-12-07 18:49:04,201 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 18:49:40,038 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8683811093446184, best pos: [11.80110342 15.733356  ]
+2025-12-07 18:49:40,100 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 19:10:06,072 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8781802243837818, best pos: [171.58221579  16.80596717]
+2025-12-07 19:10:08,056 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 19:10:59,226 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8872358598691139, best pos: [11.94234499  6.94773459]
+2025-12-07 19:10:59,304 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 19:37:35,329 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8988296762984398, best pos: [145.27690571  18.27541614]
+2025-12-07 19:37:39,238 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 19:38:15,038 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8690685750259162, best pos: [12.59328383  7.95617837]
+2025-12-07 19:38:15,117 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 19:49:50,751 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798988475482185, best pos: [73.19098563 16.76861092]
+2025-12-07 19:49:51,616 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 19:50:43,457 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8895904544679732, best pos: [13.38115686 15.9447271 ]
+2025-12-07 19:50:43,568 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 20:12:22,746 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8975458343855767, best pos: [152.8376973  19.9597585]
+2025-12-07 20:12:26,705 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 20:13:02,228 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8716478968842518, best pos: [12.99120552  9.48561959]
+2025-12-07 20:13:02,299 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 20:30:36,356 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8815036454772361, best pos: [174.53015974  17.61524272]
+2025-12-07 20:30:38,449 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 20:31:30,855 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8895546956905773, best pos: [14.20286658 19.39342736]
+2025-12-07 20:31:30,956 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 20:50:56,025 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8970460768389954, best pos: [195.81175975  17.45985072]
+2025-12-07 20:51:00,652 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 20:51:38,178 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8680954135849943, best pos: [13.4131221  11.70409987]
+2025-12-07 20:51:38,243 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 21:07:43,098 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798418692684177, best pos: [190.04732548  16.68973254]
+2025-12-07 21:07:45,304 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 21:08:36,849 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8887698859683131, best pos: [11.24627955 19.38200371]
+2025-12-07 21:08:36,953 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 21:27:50,704 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8985444459651468, best pos: [76.54550828 17.50314718]
+2025-12-07 21:27:53,400 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 21:28:30,652 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8689546841284056, best pos: [12.93603037 12.78626238]
+2025-12-07 21:28:30,723 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 21:46:53,000 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8817325599433335, best pos: [156.86325606  18.41184187]
+2025-12-07 21:46:54,887 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 21:47:49,159 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.88951932504226, best pos: [13.45217003 19.25150992]
+2025-12-07 21:47:49,262 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 22:13:56,024 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8989014547268745, best pos: [135.75479149  17.74905247]
+2025-12-07 22:13:59,623 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 22:14:35,761 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8710751592921298, best pos: [13.79473775  9.49677058]
+2025-12-07 22:14:35,823 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 22:22:31,755 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798422796564888, best pos: [44.9500209  16.24391122]
+2025-12-07 22:22:32,295 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 22:23:22,949 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8884487187000145, best pos: [12.8368236  15.60161841]
+2025-12-07 22:23:23,044 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 22:39:47,120 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8988654223502921, best pos: [99.66014487 16.01264363]
+2025-12-07 22:39:50,468 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 22:40:28,721 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8694707389201376, best pos: [11.33481661  8.48228129]
+2025-12-07 22:40:28,788 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 23:02:14,171 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8821339358924586, best pos: [148.04210412  16.85285588]
+2025-12-07 23:02:16,200 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 23:03:15,254 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8896616220703173, best pos: [12.10025593 15.5386223 ]
+2025-12-07 23:03:15,373 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 23:33:58,259 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8974738968878475, best pos: [162.1102283  17.2967035]
+2025-12-07 23:34:02,969 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 23:34:44,783 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8704444749043591, best pos: [11.84547638 19.98033648]
+2025-12-07 23:34:44,851 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 23:53:52,910 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.879612642907386, best pos: [181.00712361  17.22394728]
+2025-12-07 23:53:55,578 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-07 23:55:00,680 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8893052368602241, best pos: [13.21116042 19.32192224]
+2025-12-07 23:55:00,813 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 00:22:51,325 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.898437691380245, best pos: [156.37074049  18.50141562]
+2025-12-08 00:22:56,233 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 00:23:40,618 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8681524739424095, best pos: [12.96792066 19.69622318]
+2025-12-08 00:23:40,699 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 00:44:32,887 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798992086897212, best pos: [140.90220228  14.74729365]
+2025-12-08 00:44:34,789 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 00:45:40,642 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8885916329169344, best pos: [13.70083059  2.56071558]
+2025-12-08 00:45:40,759 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 01:11:15,734 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.898758438705606, best pos: [172.83140347  17.1503872 ]
+2025-12-08 01:11:20,845 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 01:12:03,571 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8712464224419897, best pos: [11.60122491 14.49281713]
+2025-12-08 01:12:03,647 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 01:35:12,290 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8797844149384539, best pos: [154.16303391  16.53663654]
+2025-12-08 01:35:14,543 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 01:36:15,955 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8881991580653127, best pos: [12.28814442 19.43779567]
+2025-12-08 01:36:16,072 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 01:59:43,158 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8981163141404777, best pos: [159.95009905  18.42051985]
+2025-12-08 01:59:47,109 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:00:22,310 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702717836040115, best pos: [11.72590117 10.70650815]
+2025-12-08 02:00:22,380 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:13:02,622 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8805859520880135, best pos: [88.40150463 17.6152628 ]
+2025-12-08 02:13:03,672 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:13:54,445 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8867724337493886, best pos: [11.16977588 19.33880463]
+2025-12-08 02:13:54,526 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:28:28,458 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8980808353250399, best pos: [62.47402365 16.63062365]
+2025-12-08 02:28:30,994 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:29:09,599 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8721633935482072, best pos: [13.00236467  7.88725317]
+2025-12-08 02:29:09,674 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:39:51,795 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8792685899640418, best pos: [76.01088485 17.57192466]
+2025-12-08 02:39:52,733 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:40:46,391 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8884132526101203, best pos: [12.89471318  7.62332035]
+2025-12-08 02:40:46,488 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:56:53,606 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8990797523176555, best pos: [114.12434637  18.60201821]
+2025-12-08 02:56:57,000 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 02:57:31,282 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8693562242327589, best pos: [11.23607069  3.09253755]
+2025-12-08 02:57:31,348 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 03:12:47,352 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8797273709965617, best pos: [134.2503526   14.67237288]
+2025-12-08 03:12:48,865 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 03:13:42,931 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8898757357034404, best pos: [14.98076243 19.75083106]
+2025-12-08 03:13:43,032 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 03:34:47,730 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8994363793130764, best pos: [174.57896449  18.34887258]
+2025-12-08 03:34:52,094 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 03:35:29,773 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8711320390787936, best pos: [12.67140631 12.99612495]
+2025-12-08 03:35:29,849 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 03:51:17,881 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8819616221491365, best pos: [186.24988214  15.2461127 ]
+2025-12-08 03:51:20,012 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 03:52:11,197 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8887701086653254, best pos: [11.33294138 10.19972636]
+2025-12-08 03:52:11,301 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:11:02,042 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8989726541430775, best pos: [92.90706118 17.5085219 ]
+2025-12-08 04:11:05,062 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:11:41,253 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8690117937323892, best pos: [11.78009606 14.34121117]
+2025-12-08 04:11:41,319 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:25:19,295 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8807576912880359, best pos: [123.65637984  17.4201313 ]
+2025-12-08 04:25:20,786 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:26:12,109 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8898760220281705, best pos: [11.69078001 19.1923796 ]
+2025-12-08 04:26:12,203 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:41:29,105 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8986874365353282, best pos: [77.09589476 15.49553817]
+2025-12-08 04:41:31,753 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:42:08,024 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8705588418520321, best pos: [12.56222483 13.93974116]
+2025-12-08 04:42:08,092 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:56:33,394 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8802998131092725, best pos: [73.58831715 16.37903685]
+2025-12-08 04:56:34,276 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 04:57:26,353 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8890911741292753, best pos: [11.51828953 17.74172528]
+2025-12-08 04:57:26,447 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 05:23:02,081 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8976172055966176, best pos: [138.63806898  16.27208729]
+2025-12-08 05:23:05,765 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 05:23:41,801 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.870616361844087, best pos: [12.76398802  9.53557038]
+2025-12-08 05:23:41,869 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 05:39:47,632 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8804722417612542, best pos: [155.79745504  15.4567238 ]
+2025-12-08 05:39:49,421 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 05:40:42,474 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8890555426073149, best pos: [13.40668614 19.92877239]
+2025-12-08 05:40:42,571 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 06:04:09,523 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8987226544771231, best pos: [186.89362741  17.93897155]
+2025-12-08 06:04:14,045 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 06:04:49,506 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.869127047118296, best pos: [11.43242887  6.34086564]
+2025-12-08 06:04:49,572 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 06:19:04,102 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8797275515673132, best pos: [115.95532024  19.58993423]
+2025-12-08 06:19:05,570 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 06:19:56,325 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8902327062885373, best pos: [11.8637552  18.44518078]
+2025-12-08 06:19:56,425 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 06:42:28,322 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8986515695908122, best pos: [98.298634   18.51178744]
+2025-12-08 16:25:58,626 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 16:26:37,750 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8692991310442981, best pos: [13.73298314 17.32686227]
+2025-12-08 16:26:37,822 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 16:28:12,901 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 16:28:51,785 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8695854341782676, best pos: [13.87033162  6.67701883]
+2025-12-08 16:28:51,859 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 16:46:24,027 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8801283858041842, best pos: [159.3418113   15.58799684]
+2025-12-08 16:46:25,858 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 16:47:19,969 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8900184653999789, best pos: [13.61362754 18.08910872]
+2025-12-08 16:47:20,069 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 17:10:03,547 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8986515314141814, best pos: [162.06610651  17.08238983]
+2025-12-08 17:10:07,651 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 17:10:45,717 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702728177819511, best pos: [13.33678096  9.91213756]
+2025-12-08 17:10:45,785 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 17:22:37,146 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8799560063987709, best pos: [58.31113979 17.43827073]
+2025-12-08 17:22:37,851 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 17:23:32,306 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8881993425856944, best pos: [13.53303661 18.22988305]
+2025-12-08 17:23:32,416 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 17:43:41,643 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8996504102301662, best pos: [118.24307702  16.09426176]
+2025-12-08 17:43:44,927 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 17:44:21,168 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.869298934058024, best pos: [14.86344572 19.49129805]
+2025-12-08 17:44:21,236 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:05:05,589 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8814462568093641, best pos: [180.6139999   14.41499744]
+2025-12-08 18:05:07,567 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:05:59,426 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8909104560128543, best pos: [13.20695306 19.46137519]
+2025-12-08 18:05:59,526 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:26:37,850 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8995432866045011, best pos: [120.08956114  17.43061793]
+2025-12-08 18:26:41,290 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:27:17,869 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8712463896109439, best pos: [12.98980193 16.24291564]
+2025-12-08 18:27:17,939 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:37:47,159 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8804717000490003, best pos: [74.31663534 16.2472874 ]
+2025-12-08 18:37:48,040 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:38:41,634 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8867721601502023, best pos: [13.03594555 16.34657577]
+2025-12-08 18:38:41,739 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:57:58,024 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.898437576850353, best pos: [154.01978332  18.47539617]
+2025-12-08 18:58:02,026 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 18:58:36,453 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8712465209351267, best pos: [11.1021389  11.82399282]
+2025-12-08 18:58:36,509 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 19:12:27,266 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8811020068797457, best pos: [99.10701672 17.99616226]
+2025-12-08 19:12:28,475 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 19:13:20,811 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8883772774984839, best pos: [12.92605379 19.77544962]
+2025-12-08 19:13:20,904 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 19:31:17,032 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8996501302682081, best pos: [92.59043375 17.65370569]
+2025-12-08 19:31:20,043 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 19:31:56,132 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8703872339761926, best pos: [12.39337945 16.05899738]
+2025-12-08 19:31:56,193 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 19:47:51,086 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8799562690471363, best pos: [119.59892773  16.99637966]
+2025-12-08 19:47:52,500 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 19:48:46,346 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8897688411375592, best pos: [13.12151418 16.69010101]
+2025-12-08 19:48:46,452 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 20:13:49,264 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8979380992657298, best pos: [150.52598536  19.47218659]
+2025-12-08 20:13:53,264 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 20:14:29,368 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8713609699604138, best pos: [12.78835257 11.1282508 ]
+2025-12-08 20:14:29,451 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 20:33:38,404 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8804719462818431, best pos: [179.26171651  18.584786  ]
+2025-12-08 20:33:40,563 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 20:34:31,419 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8906964441840799, best pos: [11.07816672 11.83461126]
+2025-12-08 20:34:31,517 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 20:59:24,541 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.9000785229665202, best pos: [172.3308395   17.04729429]
+2025-12-08 20:59:28,761 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 21:00:04,618 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8704446390595875, best pos: [12.28634892  9.91303794]
+2025-12-08 21:00:04,679 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 21:16:34,061 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8805292200410552, best pos: [182.75831887  15.27252292]
+2025-12-08 21:16:36,139 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 21:17:30,100 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8887341908186348, best pos: [14.10551282 18.76936886]
+2025-12-08 21:17:30,203 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 21:38:34,328 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8979022832233878, best pos: [199.03987914  17.12384746]
+2025-12-08 21:38:38,988 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 21:39:14,134 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8691276709081641, best pos: [11.38906958  7.5613015 ]
+2025-12-08 21:39:14,188 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 21:51:44,219 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8805876593023896, best pos: [118.02746867  16.64922123]
+2025-12-08 21:51:45,601 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 21:52:36,036 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8884489159459397, best pos: [11.06859797 14.50918381]
+2025-12-08 21:52:36,118 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 22:14:33,556 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8977951595977226, best pos: [121.77455322  16.99550914]
+2025-12-08 22:14:36,901 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 22:15:12,870 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8699862684151386, best pos: [11.57278798  8.08305095]
+2025-12-08 22:15:12,935 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 22:30:15,542 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8803001250042065, best pos: [107.07319674  17.7713093 ]
+2025-12-08 22:30:16,852 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 22:31:07,742 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8890910405110681, best pos: [11.47260919 17.23925408]
+2025-12-08 22:31:07,844 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-08 22:51:59,093 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8978312365137076, best pos: [106.51699736  16.33422218]
+2025-12-09 12:49:43,033 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 12:50:25,981 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8691839761515284, best pos: [14.89302896  4.97595189]
+2025-12-09 12:50:26,079 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 13:11:03,306 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.880128402219707, best pos: [169.67062589  15.44852991]
+2025-12-09 13:11:05,631 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 13:12:07,686 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8900184653999789, best pos: [13.7408775  18.26893739]
+2025-12-09 13:12:07,797 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 13:40:47,217 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8988299180837673, best pos: [173.42077729  17.41591159]
+2025-12-09 13:40:52,395 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 13:41:36,247 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702728177819511, best pos: [13.36116511  9.66858409]
+2025-12-09 13:41:36,335 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 13:53:30,961 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8795548766824884, best pos: [49.80009679 19.60003545]
+2025-12-09 13:53:31,686 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 13:54:29,606 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8873788186254364, best pos: [11.28606714  9.69624378]
+2025-12-09 13:54:29,711 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 14:14:24,541 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.899186691422939, best pos: [121.62929039  16.66630777]
+2025-12-09 14:14:28,023 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 14:15:06,238 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.869298934058024, best pos: [14.24320679 19.69663938]
+2025-12-09 14:15:06,313 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 14:34:50,078 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.881388966634629, best pos: [182.51378164  14.71012185]
+2025-12-09 14:34:52,115 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 14:35:46,948 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8909104560128543, best pos: [13.06598675 19.21917248]
+2025-12-09 14:35:47,047 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 14:58:54,634 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8993649126604588, best pos: [127.45802929  17.67526488]
+2025-12-09 14:58:58,186 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 14:59:34,806 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8714755338943613, best pos: [12.26091359 10.87298636]
+2025-12-09 14:59:34,875 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 15:15:09,223 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8804716343869089, best pos: [85.36640908 16.21264908]
+2025-12-09 15:15:10,309 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 15:16:03,909 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8871289525776893, best pos: [10.04054368  6.96278289]
+2025-12-09 15:16:04,007 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 15:38:42,018 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8986872647404903, best pos: [151.56838648  18.71246173]
+2025-12-09 15:38:46,120 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 15:39:22,849 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8714183914593316, best pos: [11.63953359  9.90548521]
+2025-12-09 15:39:22,916 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 15:58:40,490 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8805864609692218, best pos: [148.64807849  16.64176104]
+2025-12-09 15:58:42,425 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 15:59:38,843 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8883772774984839, best pos: [12.36506808 19.96143115]
+2025-12-09 15:59:38,946 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 16:28:57,774 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8989010093328499, best pos: [158.08113225  17.49539261]
+2025-12-09 16:29:01,917 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 16:29:39,989 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8703871683141011, best pos: [12.82745869 12.55606137]
+2025-12-09 16:29:40,057 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 16:44:16,123 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798416886976662, best pos: [165.50985965  16.12090365]
+2025-12-09 16:44:18,063 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 16:45:12,739 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8897688411375592, best pos: [13.98450335 16.17047053]
+2025-12-09 16:45:12,843 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 17:07:23,584 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8982590692881033, best pos: [89.69711857 17.35658432]
+2025-12-09 17:07:26,477 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 17:08:03,637 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8713609699604138, best pos: [12.92797819 11.77505367]
+2025-12-09 17:08:03,704 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 17:23:45,768 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8799561541384765, best pos: [155.30482021  18.51937187]
+2025-12-09 17:23:47,700 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 17:24:42,284 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8900187771757959, best pos: [13.19704494 18.37940258]
+2025-12-09 17:24:42,381 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 17:47:27,591 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.9000071708437944, best pos: [173.38408984  17.91996952]
+2025-12-09 17:47:31,859 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 17:48:08,641 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8704446390595875, best pos: [12.14266796  9.56838329]
+2025-12-09 17:48:08,712 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 18:03:26,668 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8802427035052887, best pos: [136.14705241  15.46620967]
+2025-12-09 18:03:28,237 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 18:04:22,071 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8886271180951439, best pos: [13.41697479 19.00500906]
+2025-12-09 18:04:22,167 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 18:25:24,721 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8977596362428827, best pos: [129.29053954  17.97569164]
+2025-12-09 18:25:28,285 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 18:26:03,516 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8691276709081641, best pos: [11.08063415  7.21849097]
+2025-12-09 18:26:03,605 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 18:40:07,429 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8811606102963083, best pos: [125.72987438  19.93460639]
+2025-12-09 18:40:09,021 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 18:41:00,215 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8884489159459397, best pos: [11.61777064 14.35991134]
+2025-12-09 18:41:00,308 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:02:16,119 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8977595344385341, best pos: [126.08597054  16.81489234]
+2025-12-09 19:02:19,561 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:02:55,118 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8699862684151386, best pos: [11.51774058  8.71144785]
+2025-12-09 19:02:55,184 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:19:57,734 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8802430154002228, best pos: [175.70065422  18.38187166]
+2025-12-09 19:19:59,931 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:20:51,217 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8890197265649731, best pos: [11.28097393 13.06732357]
+2025-12-09 19:20:51,311 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:41:37,061 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8979026013619767, best pos: [91.73075087 16.7155814 ]
+2025-12-09 19:41:40,004 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:42:15,745 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8677516397055383, best pos: [12.91579025 11.54372175]
+2025-12-09 19:42:15,812 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:58:36,460 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8807013860446716, best pos: [194.97318286  15.24433597]
+2025-12-09 19:58:38,659 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 19:59:32,150 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8909816490662855, best pos: [13.11297504 19.00848243]
+2025-12-09 19:59:32,248 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 20:19:46,416 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8985088589825889, best pos: [150.7752209   17.43192339]
+2025-12-09 20:19:50,303 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 20:20:26,304 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8702726207956768, best pos: [11.71434066 11.01618196]
+2025-12-09 20:20:26,368 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 20:34:30,298 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8805866743710187, best pos: [197.69018133  18.37156711]
+2025-12-09 20:34:32,723 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 20:35:24,419 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8905180193378632, best pos: [11.82258676 19.20549394]
+2025-12-09 20:35:24,513 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 20:53:08,246 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8992580180945776, best pos: [163.11861658  16.30786139]
+2025-12-09 20:53:12,293 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 20:53:48,338 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8685530947774834, best pos: [11.25180612  6.70682338]
+2025-12-09 20:53:48,411 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 21:11:59,242 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8781802243837818, best pos: [171.24292675  16.20184054]
+2025-12-09 21:12:01,257 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 21:12:52,820 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8872358598691139, best pos: [11.49633529  6.66235015]
+2025-12-09 21:12:52,914 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 21:36:00,993 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8988296762984398, best pos: [145.39400724  18.48540062]
+2025-12-09 21:36:04,876 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 21:36:40,577 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8690685750259162, best pos: [12.86736454  7.78826286]
+2025-12-09 21:36:40,644 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 21:50:08,093 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8793826942633494, best pos: [72.24624099 14.52550296]
+2025-12-09 21:50:08,908 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 21:51:02,503 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8895904544679732, best pos: [13.2256192  15.46582487]
+2025-12-09 21:51:02,600 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 22:11:52,527 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8973317843801716, best pos: [151.46686772  19.59750836]
+2025-12-09 22:11:56,540 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 22:12:35,427 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8714763382549806, best pos: [15.64170166 19.93989399]
+2025-12-09 22:12:35,498 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 22:26:32,472 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.881446355302501, best pos: [197.63111335  17.67512879]
+2025-12-09 22:26:34,851 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 22:27:32,044 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8895546956905773, best pos: [14.66190727 19.67977281]
+2025-12-09 22:27:32,148 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 22:50:21,190 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8971887683589029, best pos: [187.61293669  17.22875786]
+2025-12-09 22:50:25,738 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 22:51:04,664 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.86821002676551, best pos: [13.19854922  9.84941346]
+2025-12-09 22:51:04,734 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 23:06:46,876 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798992907673353, best pos: [183.87556752  14.53621985]
+2025-12-09 23:06:48,909 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 23:07:43,267 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8871644759325295, best pos: [12.77924785 19.1689281 ]
+2025-12-09 23:07:43,373 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 23:27:34,097 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8981163968565108, best pos: [86.23279327 17.72609242]
+2025-12-09 23:27:37,023 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 23:28:14,802 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8689546841284056, best pos: [12.02352047 12.84134283]
+2025-12-09 23:28:14,871 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 23:46:49,564 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8815032186736422, best pos: [128.5479906   16.32327076]
+2025-12-09 23:46:51,133 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-09 23:47:47,450 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.88951932504226, best pos: [13.16393853 19.01670453]
+2025-12-09 23:47:47,545 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 00:10:58,767 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8989012702064929, best pos: [114.77152834  15.36175581]
+2025-12-10 00:11:02,038 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 00:11:41,782 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8710751592921298, best pos: [13.54736087  9.55317118]
+2025-12-10 00:11:41,853 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 00:28:07,131 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8804724387475285, best pos: [161.76473159  17.24548098]
+2025-12-10 00:28:09,198 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 00:29:02,999 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8884487187000145, best pos: [12.4173748  15.71419403]
+2025-12-10 00:29:03,097 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 00:50:34,329 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8991151293287448, best pos: [116.28128012  16.58987   ]
+2025-12-10 00:50:37,909 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 00:51:15,965 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8694707389201376, best pos: [11.33124445  8.99393859]
+2025-12-10 00:51:16,037 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 01:09:04,947 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.882133903061413, best pos: [149.50093003  16.0384393 ]
+2025-12-10 01:09:06,719 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 01:10:05,892 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8896616220703173, best pos: [12.27918318 15.87610151]
+2025-12-10 01:10:06,000 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 01:30:48,225 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.89722420899771, best pos: [136.00518158  17.58428136]
+2025-12-10 01:30:51,873 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 01:31:28,466 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8701010785819288, best pos: [14.13086144 13.65664455]
+2025-12-10 01:31:28,545 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 01:46:06,666 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8796126100763404, best pos: [177.22160174  17.59792149]
+2025-12-10 01:46:08,762 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 01:47:00,202 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8893052368602241, best pos: [13.39498265 19.01368844]
+2025-12-10 01:47:00,300 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:06:24,327 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8984376595663861, best pos: [188.79303783  17.55960142]
+2025-12-10 02:06:28,796 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:07:04,169 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8680379920860763, best pos: [12.24176533  9.35720452]
+2025-12-10 02:07:04,228 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:21:26,408 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798992086897212, best pos: [140.98587966  14.56392329]
+2025-12-10 02:21:27,949 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:22:20,276 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8885916329169344, best pos: [13.22021891  2.5331377 ]
+2025-12-10 02:22:20,373 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:40:39,173 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8992936305282226, best pos: [92.34141063 19.72321614]
+2025-12-10 02:40:42,135 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:41:17,353 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8712464224419897, best pos: [11.47418759 14.05336714]
+2025-12-10 02:41:17,430 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:56:35,261 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8798417543597579, best pos: [132.11213064  16.82765528]
+2025-12-10 02:56:36,798 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 02:57:28,531 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8882348341266756, best pos: [12.65704539 18.29388548]
+2025-12-10 02:57:28,634 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 03:21:23,303 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8981876789887469, best pos: [133.66571872  18.90831656]
+2025-12-10 03:21:26,896 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 03:22:01,036 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8701572360855874, best pos: [11.03306923 18.13382102]
+2025-12-10 03:22:01,106 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 03:34:42,132 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8809298408761294, best pos: [178.34518761  14.35547568]
+2025-12-10 03:34:44,064 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 03:35:34,746 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8867724337493886, best pos: [11.43469325 19.2376545 ]
+2025-12-10 03:35:34,852 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 03:54:58,922 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8980095213789449, best pos: [71.64561621 16.99033056]
+2025-12-10 03:55:01,489 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 03:55:38,037 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8721633935482072, best pos: [13.06252106  7.08916295]
+2025-12-10 03:55:38,104 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 04:05:36,547 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8794404276572013, best pos: [73.60423448 17.55037456]
+2025-12-10 04:05:37,438 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 04:06:29,927 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8895193632188907, best pos: [13.34933387 17.69429011]
+2025-12-10 04:06:30,029 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 04:33:16,182 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.899436481117425, best pos: [151.1178704   17.04848497]
+2025-12-10 04:33:20,020 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+2025-12-10 04:33:54,773 - pyswarms.single.global_best - INFO - Optimization finished | best cost: -0.8694135964851082, best pos: [11.10575439  9.74025047]
+2025-12-10 04:33:54,841 - pyswarms.single.global_best - INFO - Optimize for 20 iters with {'c1': 1.5, 'c2': 1.5, 'w': 0.7}

@@ -11,7 +11,9 @@ from pyswarms.single.global_best import GlobalBestPSO
 from scipy.stats import wilcoxon
 
 
+
 # FUNÇÕES AUXILIARES
+
 
 def avaliar_modelo(modelo, X_train, y_train, X_test, y_test):
     modelo.fit(X_train, y_train)
@@ -32,9 +34,12 @@ def media_desvio(resultados):
 
 
 
-# CARREGAR E PREPARAR OS DADOS 
+# CARREGAR E PREPARAR OS DADOS
 
-dados = pd.read_csv(r'C:\Users\guilh\OneDrive\Área de Trabalho\Trabalho-Machine-Learning\Steel_industry_data.csv')
+
+dados = pd.read_csv(
+    r'C:\Users\guilh\OneDrive\Área de Trabalho\Trabalho-Machine-Learning\Steel_industry_data.csv'
+)
 
 feature_names = [
     "Usage_kWh",
@@ -45,48 +50,59 @@ feature_names = [
     "Leading_Current_Power_Factor",
     "NSM"
 ]
+
 X_original = dados[feature_names].values
 y_original = dados["Load_Type"].values
 
 
-# COMEÇO DO EXPERIMENTO – 30 ITERAÇÕES
+# Padronização
+X_scaled = StandardScaler().fit_transform(X_original)
 
-# Resultados com Dados PRÉ-PROCESSADOS
+# Balanceamento
+rus = RandomUnderSampler(random_state=42)
+X_res, y_res = rus.fit_resample(X_scaled, y_original)
+
+# HOLDOUT – Pré-processado
+X_train_pre, X_test_pre, y_train_pre, y_test_pre = train_test_split(
+    X_res, y_res, test_size=0.20, random_state=42, stratify=y_res
+)
+
+# HOLDOUT – Original
+X_train_orig, X_test_orig, y_train_orig, y_test_orig = train_test_split(
+    X_original, y_original, test_size=0.20, random_state=42, stratify=y_original
+)
+
+
+
+# LISTAS DE RESULTADOS E HIPERPARÂMETROS
+
+
+# Resultados
 result_dt_normal_pre = []
 result_rf_normal_pre = []
 result_dt_pso_pre    = []
 result_rf_pso_pre    = []
-
-# Resultados com Dados ORIGINAIS
 result_dt_pso_orig   = []
 result_rf_pso_orig   = []
+
+# Hiperparâmetros encontrados (armazenar todas as iterações)
+best_params_dt_pre = []
+best_params_rf_pre = []
+best_params_dt_orig = []
+best_params_rf_orig = []
+
+
+
+# LOOP DE 30 ITERAÇÕES
+
 
 for iter in range(30):
 
     print(f"\n ITERAÇÃO {iter+1} / 30 ")
 
-    # PREPARAÇÃO DOS DADOS PRÉ-PROCESSADOS
-
-    # Padronização
-    X_scaled = StandardScaler().fit_transform(X_original)
-
-    # Balanceamento
-    rus = RandomUnderSampler(random_state=iter)
-    X_res, y_res = rus.fit_resample(X_scaled, y_original)
-
-    # HOLDOUT – PRÉ-PROCESSADO
-    X_train_pre, X_test_pre, y_train_pre, y_test_pre = train_test_split(
-        X_res, y_res, test_size=0.20, random_state=iter, stratify=y_res
-    )
-    
-    # HOLDOUT – ORIGINAL
-    X_train_orig, X_test_orig, y_train_orig, y_test_orig = train_test_split(
-        X_original, y_original, test_size=0.20, random_state=iter, stratify=y_original
-    )
-
-
-
-    # 1) MODELOS NORMAIS (Pré-processado, Sem PSO)
+   
+    # 1) MODELOS NORMAIS – PRÉ-PROCESSADOS
+   
 
     modelo_dt = DecisionTreeClassifier(random_state=iter)
     modelo_rf = RandomForestClassifier(random_state=iter)
@@ -99,16 +115,20 @@ for iter in range(30):
     )
 
 
-    # 2) PSO – OTIMIZAÇÃO DECISION TREE (Pré-processado)
+   
+    # 2) PSO – DECISION TREE (Pré-processado)
+   
 
     def pso_dt_pre(params):
         params = params.astype(int)
         scores = []
         kfold = StratifiedKFold(n_splits=5, shuffle=True, random_state=iter)
         for max_depth, min_split in params:
-            model = DecisionTreeClassifier(max_depth=max_depth,
-                                           min_samples_split=min_split,
-                                           random_state=iter)
+            model = DecisionTreeClassifier(
+                max_depth=max_depth,
+                min_samples_split=min_split,
+                random_state=iter
+            )
             score = cross_val_score(model, X_train_pre, y_train_pre, cv=kfold,
                                     scoring='accuracy').mean()
             scores.append(-score)
@@ -120,9 +140,16 @@ for iter in range(30):
         options={'c1':1.5,'c2':1.5,'w':0.7},
         bounds=bounds_dt
     )
+
     _, best_pos_dt_pre = pso_dt_opt.optimize(pso_dt_pre, iters=20)
+
     best_dt_depth_pre = int(best_pos_dt_pre[0])
     best_dt_split_pre = int(best_pos_dt_pre[1])
+
+    best_params_dt_pre.append({
+        "max_depth": best_dt_depth_pre,
+        "min_samples_split": best_dt_split_pre
+    })
 
     modelo_dt_pso_pre = DecisionTreeClassifier(
         max_depth=best_dt_depth_pre,
@@ -134,7 +161,9 @@ for iter in range(30):
     )
 
 
-    # 3) PSO – OTIMIZAÇÃO RANDOM FOREST (Pré-processado)
+   
+    # 3) PSO – RANDOM FOREST (Pré-processado)
+   
 
     def pso_rf_pre(params):
         params = params.astype(int)
@@ -157,9 +186,16 @@ for iter in range(30):
         options={'c1':1.5,'c2':1.5,'w':0.7},
         bounds=bounds_rf
     )
+
     _, best_pos_rf_pre = pso_rf_opt.optimize(pso_rf_pre, iters=20)
+
     best_rf_estim_pre = int(best_pos_rf_pre[0])
     best_rf_depth_pre = int(best_pos_rf_pre[1])
+
+    best_params_rf_pre.append({
+        "n_estimators": best_rf_estim_pre,
+        "max_depth": best_rf_depth_pre
+    })
 
     modelo_rf_pso_pre = RandomForestClassifier(
         n_estimators=best_rf_estim_pre,
@@ -169,27 +205,36 @@ for iter in range(30):
     result_rf_pso_pre.append(
         avaliar_modelo(modelo_rf_pso_pre, X_train_pre, y_train_pre, X_test_pre, y_test_pre)
     )
-    
 
-    # 4) PSO – OTIMIZAÇÃO DECISION TREE (Original)
+
+   
+    # 4) PSO – DECISION TREE (Original)
+   
 
     def pso_dt_orig(params):
         params = params.astype(int)
         scores = []
         kfold = StratifiedKFold(n_splits=5, shuffle=True, random_state=iter)
         for max_depth, min_split in params:
-            model = DecisionTreeClassifier(max_depth=max_depth,
-                                           min_samples_split=min_split,
-                                           random_state=iter)
+            model = DecisionTreeClassifier(
+                max_depth=max_depth,
+                min_samples_split=min_split,
+                random_state=iter
+            )
             score = cross_val_score(model, X_train_orig, y_train_orig, cv=kfold,
                                     scoring='accuracy').mean()
             scores.append(-score)
         return np.array(scores)
 
-    pso_dt_opt.optimize(pso_dt_orig, iters=20) # Reutilizando a instância, apenas mudando a função de custo
     _, best_pos_dt_orig = pso_dt_opt.optimize(pso_dt_orig, iters=20)
+
     best_dt_depth_orig = int(best_pos_dt_orig[0])
     best_dt_split_orig = int(best_pos_dt_orig[1])
+
+    best_params_dt_orig.append({
+        "max_depth": best_dt_depth_orig,
+        "min_samples_split": best_dt_split_orig
+    })
 
     modelo_dt_pso_orig = DecisionTreeClassifier(
         max_depth=best_dt_depth_orig,
@@ -201,7 +246,9 @@ for iter in range(30):
     )
 
 
-    # 5) PSO – OTIMIZAÇÃO RANDOM FOREST (Original)
+   
+    # 5) PSO – RANDOM FOREST (Original)
+   
 
     def pso_rf_orig(params):
         params = params.astype(int)
@@ -218,10 +265,15 @@ for iter in range(30):
             scores.append(-score)
         return np.array(scores)
 
-    pso_rf_opt.optimize(pso_rf_orig, iters=20) # Reutilizando a instância, apenas mudando a função de custo
     _, best_pos_rf_orig = pso_rf_opt.optimize(pso_rf_orig, iters=20)
+
     best_rf_estim_orig = int(best_pos_rf_orig[0])
     best_rf_depth_orig = int(best_pos_rf_orig[1])
+
+    best_params_rf_orig.append({
+        "n_estimators": best_rf_estim_orig,
+        "max_depth": best_rf_depth_orig
+    })
 
     modelo_rf_pso_orig = RandomForestClassifier(
         n_estimators=best_rf_estim_orig,
@@ -233,75 +285,102 @@ for iter in range(30):
     )
 
 
+
 # RESULTADOS FINAIS
+
+
 print("\n\n RESULTADOS FINAIS \n")
 
-print("\n  Decision Tree NORMAL (Pré-processado)")
+print("\nDecision Tree NORMAL (Pré-processado)")
 print(media_desvio(result_dt_normal_pre))
 
-print("\n Decision Tree PSO (Pré-processado)")
+print("\nDecision Tree PSO (Pré-processado)")
 print(media_desvio(result_dt_pso_pre))
 
-print("\n Decision Tree PSO (Original)")
+print("\nDecision Tree PSO (Original)")
 print(media_desvio(result_dt_pso_orig))
 
-print("\n Random Forest NORMAL (Pré-processado)")
+print("\nRandom Forest NORMAL (Pré-processado)")
 print(media_desvio(result_rf_normal_pre))
 
-print("\n Random Forest PSO (Pré-processado)")
+print("\nRandom Forest PSO (Pré-processado)")
 print(media_desvio(result_rf_pso_pre))
 
-print("\n Random Forest PSO (Original)")
+print("\nRandom Forest PSO (Original)")
 print(media_desvio(result_rf_pso_orig))
+
+
+
+# MELHORES HIPERPARÂMETROS ENCONTRADOS
+
+
+idx_best_dt_pre = np.argmax([r["acc"] for r in result_dt_pso_pre])
+idx_best_rf_pre = np.argmax([r["acc"] for r in result_rf_pso_pre])
+idx_best_dt_orig = np.argmax([r["acc"] for r in result_dt_pso_orig])
+idx_best_rf_orig = np.argmax([r["acc"] for r in result_rf_pso_orig])
+
+print("\n\n===== MELHORES HIPERPARÂMETROS =====\n")
+
+print("Decision Tree – Pré-processado:")
+print(" Iteração:", idx_best_dt_pre + 1)
+print(" Hiperparâmetros:", best_params_dt_pre[idx_best_dt_pre])
+print(" Desempenho:", result_dt_pso_pre[idx_best_dt_pre])
+
+print("\nRandom Forest – Pré-processado:")
+print(" Iteração:", idx_best_rf_pre + 1)
+print(" Hiperparâmetros:", best_params_rf_pre[idx_best_rf_pre])
+print(" Desempenho:", result_rf_pso_pre[idx_best_rf_pre])
+
+print("\nDecision Tree – Original:")
+print(" Iteração:", idx_best_dt_orig + 1)
+print(" Hiperparâmetros:", best_params_dt_orig[idx_best_dt_orig])
+print(" Desempenho:", result_dt_pso_orig[idx_best_dt_orig])
+
+print("\nRandom Forest – Original:")
+print(" Iteração:", idx_best_rf_orig + 1)
+print(" Hiperparâmetros:", best_params_rf_orig[idx_best_rf_orig])
+print(" Desempenho:", result_rf_pso_orig[idx_best_rf_orig])
+
 
 
 # TESTE DE WILCOXON
 
-# Extração das Acurácias
-# Pré-processado (Normal vs PSO)
+
 acc_dt_norm_pre = [r["acc"] for r in result_dt_normal_pre]
 acc_dt_pso_pre  = [r["acc"] for r in result_dt_pso_pre]
 
 acc_rf_norm_pre = [r["acc"] for r in result_rf_normal_pre]
 acc_rf_pso_pre  = [r["acc"] for r in result_rf_pso_pre]
 
-# PSO (Original vs Pré-processado)
 acc_dt_pso_orig = [r["acc"] for r in result_dt_pso_orig]
 acc_rf_pso_orig = [r["acc"] for r in result_rf_pso_orig]
 
+print("\n\n===== TESTE WILCOXON =====\n")
 
-print("\n  TESTE WILCOXON  \n")
+print("Decision Tree PSO (Original vs Pré-processado)")
+print(" p-valor:", wilcoxon(acc_dt_pso_orig, acc_dt_pso_pre).pvalue)
 
-# CASO 1: PSO (Original vs. Pré-processado)
-print(" Decision Tree PSO (Original vs. Pré-processado)")
-print("p-valor:", wilcoxon(acc_dt_pso_orig, acc_dt_pso_pre).pvalue)
+print("\nRandom Forest PSO (Original vs Pré-processado)")
+print(" p-valor:", wilcoxon(acc_rf_pso_orig, acc_rf_pso_pre).pvalue)
 
-print("\n Random Forest PSO (Original vs. Pré-processado)")
-print("p-valor:", wilcoxon(acc_rf_pso_orig, acc_rf_pso_pre).pvalue)
+print("\nDecision Tree (Normal vs PSO)")
+print(" p-valor:", wilcoxon(acc_dt_norm_pre, acc_dt_pso_pre).pvalue)
 
-print("\n---")
-
-# CASO 2: Pré-processado (Normal vs. PSO)
-print(" Decision Tree (Normal vs. PSO) – Dados Pré-processados")
-print("p-valor:", wilcoxon(acc_dt_norm_pre, acc_dt_pso_pre).pvalue)
-
-print("\n Random Forest (Normal vs. PSO) – Dados Pré-processados")
-print("p-valor:", wilcoxon(acc_rf_norm_pre, acc_rf_pso_pre).pvalue)
+print("\nRandom Forest (Normal vs PSO)")
+print(" p-valor:", wilcoxon(acc_rf_norm_pre, acc_rf_pso_pre).pvalue)
 
 
 
-# MELHOR MODELO DE CADA CASO
+# MELHORES MODELOS
 
 
-print("\n  MELHORES MODELOS  \n")
+print("\n===== MELHORES MODELOS =====\n")
 
-# Melhores DT (PSO Original vs PSO Pré-processado)
 if np.mean(acc_dt_pso_pre) > np.mean(acc_dt_pso_orig):
     print("Melhor Decision Tree PSO: Pré-processado")
 else:
     print("Melhor Decision Tree PSO: Original")
-    
-# Melhores RF (PSO Original vs PSO Pré-processado)
+
 if np.mean(acc_rf_pso_pre) > np.mean(acc_rf_pso_orig):
     print("Melhor Random Forest PSO: Pré-processado")
 else:
@@ -309,13 +388,11 @@ else:
 
 print("\n---")
 
-# Melhores DT (Normal vs PSO em Pré-processado)
 if np.mean(acc_dt_pso_pre) > np.mean(acc_dt_norm_pre):
     print("Melhor Decision Tree em Pré-processado: PSO")
 else:
     print("Melhor Decision Tree em Pré-processado: Normal")
 
-# Melhores RF (Normal vs PSO em Pré-processado)
 if np.mean(acc_rf_pso_pre) > np.mean(acc_rf_norm_pre):
     print("Melhor Random Forest em Pré-processado: PSO")
 else:
